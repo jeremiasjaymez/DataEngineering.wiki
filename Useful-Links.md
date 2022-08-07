@@ -5,6 +5,9 @@ Python
 * [PEP 8](https://peps.python.org/pep-0008/)
 
 Synapse
+* [How to use Synapse Notebooks?](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-development-using-notebooks)
+* [Samples for Synapse](https://docs.microsoft.com/en-us/samples/azure-samples/synapse/update-this-to-unique-url-stub/)
+* [Azure Synapse Analytics Blog](https://techcommunity.microsoft.com/t5/azure-synapse-analytics-blog/bg-p/AzureSynapseAnalyticsBlog)
 * [Data Exploration with Azure Synapse for Cloud Professionals](https://www.youtube.com/watch?v=-OUDrRLJ3gY)
 * [Synapse Influencers program](https://azure.github.io/Synapse/influencers/)
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
