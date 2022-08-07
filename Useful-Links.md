@@ -33,4 +33,5 @@
 
 # Blogs
 * [Mcsft Tech Community](https://techcommunity.microsoft.com/)
+* [Azure Synapse Analytics Blog](https://techcommunity.microsoft.com/t5/azure-synapse-analytics-blog/bg-p/AzureSynapseAnalyticsBlog)
 * [PowerBI](https://powerbi.microsoft.com/es-es/blog/)
