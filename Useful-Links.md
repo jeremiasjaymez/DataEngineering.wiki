@@ -20,7 +20,6 @@
 * [Bicep Quickstart](https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/add-template-to-azure-pipelines?tabs=CLI)
 * [Bicep Best practices](https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices)
 * [YML Schema](https://www.google.com/url?q=https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view%3Dazure-devops%26tabs%3Dexample%252Cparameter-schema&sa=D&source=editors&ust=1659880515743536&usg=AOvVaw25GN_CAPriJefmLOtC1mS3)
-* [DevOps Blog](https://devblogs.microsoft.com/devops/)
 
 # Security
 * [Azure Sentinel](https://github.com/Azure/Azure-Sentinel)
@@ -36,3 +35,4 @@
 * [Azure Synapse Analytics Overview](https://azure.github.io/Synapse/)
 * [Azure Synapse Analytics Blog](https://techcommunity.microsoft.com/t5/azure-synapse-analytics-blog/bg-p/AzureSynapseAnalyticsBlog)
 * [PowerBI](https://powerbi.microsoft.com/es-es/blog/)
+* [DevOps Blog](https://devblogs.microsoft.com/devops/)
