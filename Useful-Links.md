@@ -1,11 +1,11 @@
-Data
+# Data
 * [Synthetic Data](https://www.youtube.com/watch?v=boHSynsFej8)
 
-Python 
+# Python 
 * [The Best of the Best Practices (BOBP) Guide for Python](https://gist.github.com/sloria/7001839)
 * [PEP 8](https://peps.python.org/pep-0008/)
 
-Synapse
+# Synapse
 * [How to use Synapse Notebooks?](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-development-using-notebooks)
 * [Samples for Synapse](https://docs.microsoft.com/en-us/samples/azure-samples/synapse/update-this-to-unique-url-stub/)
 * [Azure Synapse Analytics Blog](https://techcommunity.microsoft.com/t5/azure-synapse-analytics-blog/bg-p/AzureSynapseAnalyticsBlog)
@@ -13,14 +13,14 @@ Synapse
 * [Synapse Influencers program](https://azure.github.io/Synapse/influencers/)
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
 
-PowerBI
+# PowerBI
 * [PowerBI to Azure DB using PEP](https://www.datahai.co.uk/power-bi/connecting-power-bi-to-azure-sql-database-using-private-endpoints/)
 
-CI/CD
+# CI/CD
 * [DACPAC](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops&tabs=yaml)
 * [Bicep Quickstart](https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/add-template-to-azure-pipelines?tabs=CLI)
 * [Bicep Best practices](https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices)
 * [YML Schema](https://www.google.com/url?q=https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view%3Dazure-devops%26tabs%3Dexample%252Cparameter-schema&sa=D&source=editors&ust=1659880515743536&usg=AOvVaw25GN_CAPriJefmLOtC1mS3)
 
-Security
+# Security
 * [Azure Sentinel](https://github.com/Azure/Azure-Sentinel)
