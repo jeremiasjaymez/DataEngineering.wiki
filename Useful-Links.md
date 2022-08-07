@@ -1,4 +1,5 @@
-
+Data
+* [Synthetic Data](https://www.youtube.com/watch?v=boHSynsFej8)
 
 Python 
 * [The Best of the Best Practices (BOBP) Guide for Python](https://gist.github.com/sloria/7001839)
