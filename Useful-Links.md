@@ -11,6 +11,8 @@
 * [Data Exploration with Azure Synapse for Cloud Professionals](https://www.youtube.com/watch?v=-OUDrRLJ3gY)
 * [Synapse Influencers program](https://azure.github.io/Synapse/influencers/)
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
+* [Synapse Notebooks](https://docs.microsoft.com/en-us/learn/modules/orchestrate-data-movement-transformation-azure-data-factory/5a-exercise-integrate-notebook-azure-synapse-pipelines)
+
 
 # PowerBI
 * [PowerBI to Azure DB using PEP](https://www.datahai.co.uk/power-bi/connecting-power-bi-to-azure-sql-database-using-private-endpoints/)
