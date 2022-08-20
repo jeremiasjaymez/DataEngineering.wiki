@@ -2,7 +2,7 @@
 * [Synthetic Data](https://www.youtube.com/watch?v=boHSynsFej8)
 
 # Performance
-[Identify and troubleshoot query performance](https://docs.microsoft.com/en-us/learn/modules/manage-monitor-data-warehouse-activities-azure-synapse-analytics/6-use-dynamic-management-views-to-identify-troubleshoot-query-performance)
+* [Identify and troubleshoot query performance](https://docs.microsoft.com/en-us/learn/modules/manage-monitor-data-warehouse-activities-azure-synapse-analytics/6-use-dynamic-management-views-to-identify-troubleshoot-query-performance)
 
 # Python 
 * [The Best of the Best Practices (BOBP) Guide for Python](https://gist.github.com/sloria/7001839)
@@ -26,14 +26,14 @@
 * [Bicep Best practices](https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices)
 * [YML Schema](https://www.google.com/url?q=https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view%3Dazure-devops%26tabs%3Dexample%252Cparameter-schema&sa=D&source=editors&ust=1659880515743536&usg=AOvVaw25GN_CAPriJefmLOtC1mS3)
 
-# Security
-* [Azure Sentinel](https://github.com/Azure/Azure-Sentinel)
-
 # Architecture
 * [Architecture](https://docs.microsoft.com/en-us/azure/architecture/browse/)
 * [Big Data Architecture](https://docs.microsoft.com/en-us/azure/architecture/data-guide/big-data/)
 * [Data Warehousing Architecture](https://docs.microsoft.com/en-us/azure/architecture/data-guide/relational-data/data-warehousing)
 
+# Security
+* [Azure Sentinel](https://github.com/Azure/Azure-Sentinel)
+* [Manage sensitive data](https://docs.microsoft.com/en-us/learn/modules/secure-data-warehouse-azure-synapse-analytics/7-manage-sensitive-data)
 
 # Blogs
 * [Mcsft Tech Community](https://techcommunity.microsoft.com/)
