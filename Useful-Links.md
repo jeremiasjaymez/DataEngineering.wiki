@@ -12,6 +12,8 @@
 * [Synapse Influencers program](https://azure.github.io/Synapse/influencers/)
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
 * [Synapse Notebooks](https://docs.microsoft.com/en-us/learn/modules/orchestrate-data-movement-transformation-azure-data-factory/5a-exercise-integrate-notebook-azure-synapse-pipelines)
+* [Synapse Analyze Data with Spark](https://docs.microsoft.com/en-us/learn/modules/understand-big-data-engineering-with-apache-spark-azure-synapse-analytics/)
+
 
 
 # PowerBI
