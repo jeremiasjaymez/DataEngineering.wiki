@@ -1,6 +1,9 @@
 # Data
 * [Synthetic Data](https://www.youtube.com/watch?v=boHSynsFej8)
 
+# Performance
+[Identify and troubleshoot query performance](https://docs.microsoft.com/en-us/learn/modules/manage-monitor-data-warehouse-activities-azure-synapse-analytics/6-use-dynamic-management-views-to-identify-troubleshoot-query-performance)
+
 # Python 
 * [The Best of the Best Practices (BOBP) Guide for Python](https://gist.github.com/sloria/7001839)
 * [PEP 8](https://peps.python.org/pep-0008/)
@@ -13,8 +16,6 @@
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
 * [Synapse Notebooks](https://docs.microsoft.com/en-us/learn/modules/orchestrate-data-movement-transformation-azure-data-factory/5a-exercise-integrate-notebook-azure-synapse-pipelines)
 * [Synapse Analyze Data with Spark](https://docs.microsoft.com/en-us/learn/modules/understand-big-data-engineering-with-apache-spark-azure-synapse-analytics/)
-
-
 
 # PowerBI
 * [PowerBI to Azure DB using PEP](https://www.datahai.co.uk/power-bi/connecting-power-bi-to-azure-sql-database-using-private-endpoints/)
