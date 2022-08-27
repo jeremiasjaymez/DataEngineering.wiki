@@ -8,14 +8,22 @@
 * [The Best of the Best Practices (BOBP) Guide for Python](https://gist.github.com/sloria/7001839)
 * [PEP 8](https://peps.python.org/pep-0008/)
 
+# Bicep
+## Synapse
+[Resource types](https://docs.microsoft.com/en-us/azure/templates/microsoft.synapse/allversions)
+
 # Synapse
-* [How to use Synapse Notebooks?](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-development-using-notebooks)
+## General
 * [Samples for Synapse](https://docs.microsoft.com/en-us/samples/azure-samples/synapse/update-this-to-unique-url-stub/)
 * [Data Exploration with Azure Synapse for Cloud Professionals](https://www.youtube.com/watch?v=-OUDrRLJ3gY)
 * [Synapse Influencers program](https://azure.github.io/Synapse/influencers/)
+## Private connections
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
-* [Synapse Notebooks](https://docs.microsoft.com/en-us/learn/modules/orchestrate-data-movement-transformation-azure-data-factory/5a-exercise-integrate-notebook-azure-synapse-pipelines)
+## Notebooks
+* [How to use Synapse Notebooks?](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-development-using-notebooks)
 * [Synapse Analyze Data with Spark](https://docs.microsoft.com/en-us/learn/modules/understand-big-data-engineering-with-apache-spark-azure-synapse-analytics/)
+## Pipelines
+* [Synapse Notebooks](https://docs.microsoft.com/en-us/learn/modules/orchestrate-data-movement-transformation-azure-data-factory/5a-exercise-integrate-notebook-azure-synapse-pipelines)
 
 # PowerBI
 * [PowerBI to Azure DB using PEP](https://www.datahai.co.uk/power-bi/connecting-power-bi-to-azure-sql-database-using-private-endpoints/)
@@ -34,6 +42,7 @@
 # Security
 * [Azure Sentinel](https://github.com/Azure/Azure-Sentinel)
 * [Manage sensitive data](https://docs.microsoft.com/en-us/learn/modules/secure-data-warehouse-azure-synapse-analytics/7-manage-sensitive-data)
+
 
 # Blogs
 * [Mcsft Tech Community](https://techcommunity.microsoft.com/)
