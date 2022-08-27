@@ -9,16 +9,21 @@
 * [PEP 8](https://peps.python.org/pep-0008/)
 
 # Bicep
+## Best practices
+[Linter](https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/linter)
 ## Synapse
-[Resource types](https://docs.microsoft.com/en-us/azure/templates/microsoft.synapse/allversions)
+[workspace](https://docs.microsoft.com/en-us/azure/templates/microsoft.synapse/allversions)
+## Storage Accounts
+[storageAccounts](https://docs.microsoft.com/en-us/azure/templates/microsoft.storage/storageaccounts?tabs=bicep&pivots=deployment-language-bicep)
 
 # Synapse
 ## General
 * [Samples for Synapse](https://docs.microsoft.com/en-us/samples/azure-samples/synapse/update-this-to-unique-url-stub/)
 * [Data Exploration with Azure Synapse for Cloud Professionals](https://www.youtube.com/watch?v=-OUDrRLJ3gY)
 * [Synapse Influencers program](https://azure.github.io/Synapse/influencers/)
-## Private connections
+## Security
 * [Synapse PEP](https://www.thedataguy.blog/azure-synapse-understanding-private-endpoints/#private-link-hub)
+* [Conditional Access](https://docs.microsoft.com/en-us/azure/azure-sql/database/conditional-access-configure?view=azuresql)
 ## Notebooks
 * [How to use Synapse Notebooks?](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-development-using-notebooks)
 * [Synapse Analyze Data with Spark](https://docs.microsoft.com/en-us/learn/modules/understand-big-data-engineering-with-apache-spark-azure-synapse-analytics/)
