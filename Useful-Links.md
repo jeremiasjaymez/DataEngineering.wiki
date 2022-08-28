@@ -1,3 +1,31 @@
+# Table of Contents
+
+- [Data](#data)
+- [Performance](#performance)
+- [Python](#python)
+- [Azure CLI Source Code](#azure-cli-source-code)
+- [Bicep](#bicep)
+  * [Best practices](#best-practices)
+  * [Landing Zone](#landing-zone)
+  * [Synapse](#synapse)
+  * [Storage Accounts](#storage-accounts)
+- [CI/CD](#ci-cd)
+- [Synapse](#synapse-1)
+  * [General](#general)
+  * [Security](#security)
+  * [Notebooks](#notebooks)
+- [Networking](#networking)
+- [PowerBI](#powerbi)
+- [Architecture](#architecture)
+  * [Information](#information)
+  * [Tooling](#tooling)
+  * [Azure Icons](#azure-icons)
+- [Security](#security-1)
+- [Monitoring](#monitoring)
+- [Blogs](#blogs)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # Data
 * [Synthetic Data](https://www.youtube.com/watch?v=boHSynsFej8)
 
