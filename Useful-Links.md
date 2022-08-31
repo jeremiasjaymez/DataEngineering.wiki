@@ -92,6 +92,7 @@
 * [Icons](https://docs.microsoft.com/en-us/azure/architecture/icons/)
 
 # Security
+* [Azure Policies](https://www.azadvertizer.net/azpolicyadvertizer_all.html#%7B%22col_2%22%3A%7B%7D%7D)
 * [Azure Sentinel](https://github.com/Azure/Azure-Sentinel)
 * [Manage sensitive data](https://docs.microsoft.com/en-us/learn/modules/secure-data-warehouse-azure-synapse-analytics/7-manage-sensitive-data)
 * [Azure Built-in roles](https://docs.microsoft.com/en-gb/azure/role-based-access-control/built-in-roles)
