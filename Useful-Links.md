@@ -55,6 +55,7 @@
 # CI/CD
 * [DACPAC](https://docs.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops&tabs=yaml)
 * [YML Schema](https://www.google.com/url?q=https://docs.microsoft.com/en-us/azure/devops/pipelines/yaml-schema?view%3Dazure-devops%26tabs%3Dexample%252Cparameter-schema&sa=D&source=editors&ust=1659880515743536&usg=AOvVaw25GN_CAPriJefmLOtC1mS3)
+* [JSON to YML] (https://www.json2yaml.com//)
 
 # Synapse
 ## General
